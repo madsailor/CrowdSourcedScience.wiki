@@ -3,7 +3,7 @@ Adding a new science report is fairly simple, and there are two ways to do so. F
 * Decide how to word your science report.  This is important, as the exact text you choose will be used in the game.  
 **Note**: Science reports are limited to (research this number) characters, including spaces.  
 
-* Decide the specific biome/experiment/situation combination that you would like your report to be utilized in.  A helpful table of available combinations and a list of their associated eID tags can be found [here](https://github.com/madsailor/CrowdSourcedScience/wiki/Situation-and-eid-reference)
+* Decide the specific biome/experiment/situation combination that you would like your report to be utilized in.  A helpful list of eID tags and their available combinations  can be found [here](https://github.com/madsailor/CrowdSourcedScience/wiki/Situation-and-eid-reference)
 
 ## Minimal number of reports
 _Please use this method only if you want to add a report or two. For more extensive additions please use the second method listed below._
@@ -31,7 +31,7 @@ Please be aware that in order for us to add your report where you intend it to g
 
 * Edit said file with your report text using the handy framework that madsailor setup inside the file.  
 
-* Commit your edits, push them to your fork, and send a pull request [here](https://github.com/DuoDex/CrowdSourcedScience/pulls)
+* Commit your edits, push them to your fork on Github, and send a pull request [here](https://github.com/DuoDex/CrowdSourcedScience/pulls)
 
 * Thank the moderator, the repository manager, and the Git mascot Octocat, then revel in your new-found glory  
 
