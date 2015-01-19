@@ -3,7 +3,7 @@ Adding a new science report is fairly simple, and there are two ways to do so. F
 * Decide how to word your science report.  This is important, as the exact text you choose will be used in the game.  
 **Note**: Science reports are limited to (research this number) characters, including spaces.  
 
-* Decide the specific biome/experiment/situation combination that you would like your report to be utilized in.  A helpful list of eID tags and their available combinations  can be found [here](https://github.com/madsailor/CrowdSourcedScience/wiki/Situation-and-eid-reference)
+* Decide the specific biome/experiment/situation combination that you would like your report to be utilized in.  A helpful list of eID tags and their available combinations  can be found [here](https://github.com/madsailor/CrowdSourcedScience/wiki/Situational-science-and-eids)
 
 ## Minimal number of reports
 _Please use this method only if you want to add a report or two. For more extensive additions please use the second method listed below._
