@@ -1,4 +1,4 @@
-# Welcome to the CrowdSourcedScience wiki!
+## Welcome to the CrowdSourcedScience wiki!
 On these Pages we'll explain the tools and methods you will need to contribute to Crowd Sourced Science.
 
 ## Requirements

@@ -1,4 +1,3 @@
-#Adding support for a new planet  
 This is actually simpler than adding an experiment to CSS in terms of workload.  Before you begin be sure to have a text editor with a good search and replace function handy, as this will make the process MUCH easier. Once your editor is ready you may add your planet to CSS using these steps:  
 
 * Duplicate (copy and paste) one of the existing planet folders and rename it to the planet you wish to add.  

@@ -1,4 +1,3 @@
-#Adding support for a new experiment  
 This is a bit more difficult and time consuming than simply adding a new science report.  However, it is a great way to round-out the functionality of science instruments added by mods.  
 
 Before you start you will need to know the experiment ID (eID for short) of the instrument you'd like to add. This can usually be found by searching for 'experimentID =' in the .cfg file included with the part that performs the experiment. There are a few steps that you will need to follow in order to sucessfully add your experiment:

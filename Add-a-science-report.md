@@ -1,4 +1,3 @@
-# Adding a new science report
 Adding a new science report is fairly simple, and there are two ways to do so. For each of them you should first:  
 
 * Decide how to word your science report.  This is important, as the exact text you choose will be used in the game.  
