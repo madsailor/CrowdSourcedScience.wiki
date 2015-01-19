@@ -1,0 +1,2 @@
+# Situational science and eID's
+Science Data is available in different situations for each planetary body. The following table is a guide to the situational science that is available for each experiment.  Please note that planets without an atmosphere cannot perform atmosphere analysis or barometric pressure scans.
