@@ -11,7 +11,7 @@ _Please use this method only if you want to add a report or two. For more extens
 * Open a new issue with the [main repo](https://github.com/DuoDex/CrowdSourcedScience/issues) and we'll insert it for you.  
 * Thank thank the moderator, the repository manager, and the Git mascot Octocat for doing your work for you ;)  
 
-Please be aware that in order for us to add your report where you intend it to go we need to know the decision you made from the second bullet point above. For this reason you must include the following information when submitting additions by this method:
+Please be aware that we need to know where you intend your science report to be utilized in-game. For this reason you must include the following information when submitting additions by this method:
 
 * The planet that your report applies to  
 
